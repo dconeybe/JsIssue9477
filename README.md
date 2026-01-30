@@ -1,6 +1,6 @@
 # Quasar Firestore toJSON() Reproduction
 
-This project is a minimal Vue 3 / Quasar / Vite application to reproduce the bug reported in [firebase-js-sdk issue #9477](https://github.com/firebase/firebase-js-sdk/issues/9477).
+This project is a minimal Vue 3 / Quasar / Vite application to reproduce the bug reported in https://github.com/firebase/firebase-js-sdk/issues/9477.
 
 ## Setup
 
